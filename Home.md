@@ -6,7 +6,7 @@ The config can be found in `g-loadscreen/js/config.js`
 
 Colors can be in any CSS valid format like `rgba(60,60,60,1)` or `rgb(60,60,60)` for [Example](http://web.simmons.edu/~grovesd/comm244/notes/week3/css-colors#keywords)
 
-For example you want to change the ´logs´ color go in the line for `logs color` looks like this `logs: "rgba(255, 255, 255, 0.46)"` and change to example `logs: "#fcba03"` or `logs: "rgb(255, 255, 255)"`
+For example you want to change the `logs` color go in the line for `logs color` looks like this `logs: "rgba(255, 255, 255, 0.46)"` and change to example `logs: "#fcba03"` or `logs: "rgb(255, 255, 255)"`
 
          background: "linear-gradient(45deg, rgba(0,0,0,1) 0%, rgba(85,85,85,1) 100%)",
 
